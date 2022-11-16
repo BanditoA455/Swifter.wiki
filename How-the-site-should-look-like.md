@@ -1,8 +1,8 @@
 Home page:
 
-  -- I want a title, that indicates this is the home page
-  -- I want a field, where users can choose the game grid size and also the game mode
-  -- probably should insert a footer, that is on every page
+* I want a title, that indicates this is the home page
+* I want a field, where users can choose the game grid size and also the game mode
+* probably should insert a footer, that is on every page
 
 Game page:
 
