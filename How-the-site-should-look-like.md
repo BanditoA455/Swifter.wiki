@@ -6,14 +6,14 @@ Home page:
 
 Game page:
 
- Before game starts:
-  --indicator for game mode
-  --indicator for game grid size
-  --button for changing the game mode
-    --game grid --- if (gameMode === 'free roam')
-    --button for starting the game --- if (gameMode !== 'free roam')
-  --option to change grid size --- if (gameMode === 'free roam')
-  --footer
+* Before game starts:
+> * indicator for game mode
+> * indicator for game grid size
+> * button for changing the game mode
+> * game grid --- if (gameMode === 'free roam')
+> > * button for starting the game --- if (gameMode !== 'free roam')
+> > * option to change grid size --- if (gameMode === 'free roam')
+> * footer
 
  When game starts:
   --indicator for game mode
